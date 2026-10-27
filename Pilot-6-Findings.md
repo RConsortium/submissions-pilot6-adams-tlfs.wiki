@@ -115,7 +115,7 @@ In the original CDISC `ADVS` dataset, this subject does not have an `End of Trea
 According to the SAP, retrieval visits are considered for selecting assessments for the week 24 visit window
 (at least for `ADAS-COG` and `NPI-X.` endpoints).
 In that case, the last result should be from the retrieval visit. However, these visits are excluded in the `ADVS` program.
-For current subject, in the updated `ADVS` dataset, the Week 2 assessment is considered as the assessment for `End of Treatment.
+For current subject, in the updated `ADVS` dataset, the Week 2 assessment is considered as the assessment for `End of Treatment`.
 
 To correct the above findings, the `ADVS` dataset program line `filter_add` has been updated from
 
